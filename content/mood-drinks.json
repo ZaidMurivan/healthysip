@@ -1,0 +1,257 @@
+{
+  "moods": [
+    {
+      "slug": "stress-relief",
+      "title": "Stress Relief",
+      "emoji": "😌",
+      "description": "Saat merasa stres atau overwhelmed dan butuh jeda."
+    },
+    {
+      "slug": "energy-boost",
+      "title": "Energy Boost",
+      "emoji": "⚡",
+      "description": "Butuh tenaga dan semangat ekstra untuk aktivitas."
+    },
+    {
+      "slug": "focus-mode",
+      "title": "Focus Mode",
+      "emoji": "🧠",
+      "description": "Perlu konsentrasi penuh untuk kerja atau belajar."
+    },
+    {
+      "slug": "mood-booster",
+      "title": "Mood Booster",
+      "emoji": "🌈",
+      "description": "Ingin mencerahkan suasana hati dan merasa lebih bahagia."
+    },
+    {
+      "slug": "relaxation",
+      "title": "Relaxation",
+      "emoji": "🌿",
+      "description": "Ingin tenang dan rileks di penghujung hari yang panjang."
+    }
+  ],
+  "drinks": [
+    {
+      "id": "drink-1",
+      "name": "Matcha Zen Breeze",
+      "slug": "matcha-zen-breeze",
+      "description": "Perpaduan matcha premium Jepang dengan susu oat yang creamy.",
+      "benefits": "Menurunkan hormon stres dan memberikan ketenangan fokus.",
+      "ingredients": [
+        "Pure Matcha Powder",
+        "Oat Milk",
+        "Agave Nectar",
+        "Ice"
+      ],
+      "mood_category": "stress-relief",
+      "image_url": "/drinks/drink-01.png"
+    },
+    {
+      "id": "drink-2",
+      "name": "Lavender Calm Elixir",
+      "slug": "lavender-calm-elixir",
+      "description": "Teh ringan dengan ekstrak lavender asli.",
+      "benefits": "Meredakan kecemasan dan menurunkan detak jantung.",
+      "ingredients": [
+        "Lavender Extract",
+        "White Tea",
+        "Lemon Slice",
+        "Sparkling Water"
+      ],
+      "mood_category": "stress-relief",
+      "image_url": "/drinks/drink-02.png"
+    },
+    {
+      "id": "drink-3",
+      "name": "Chamomile Honey Bliss",
+      "slug": "chamomile-honey-bliss",
+      "description": "Teh chamomile dengan madu murni.",
+      "benefits": "Menenangkan saraf yang tegang.",
+      "ingredients": [
+        "Chamomile Flowers",
+        "Raw Honey",
+        "Warm Water"
+      ],
+      "mood_category": "stress-relief",
+      "image_url": "/drinks/drink-03.png"
+    },
+    {
+      "id": "drink-4",
+      "name": "Citrus Spark Shot",
+      "slug": "citrus-spark-shot",
+      "description": "Campuran jeruk mandarin, lemon, dan yuzu.",
+      "benefits": "Memberikan energi instan tanpa sugar crash.",
+      "ingredients": [
+        "Mandarin Orange",
+        "Lemon Juice",
+        "Yuzu Extract",
+        "Soda Water"
+      ],
+      "mood_category": "energy-boost",
+      "image_url": "/drinks/drink-04.png"
+    },
+    {
+      "id": "drink-5",
+      "name": "Berry Power Surge",
+      "slug": "berry-power-surge",
+      "description": "Smoothie beri dengan chia seeds.",
+      "benefits": "Energi berkelanjutan untuk aktivitas fisik.",
+      "ingredients": [
+        "Mixed Berries",
+        "Chia Seeds",
+        "Coconut Water",
+        "Mint"
+      ],
+      "mood_category": "energy-boost",
+      "image_url": "/drinks/drink-05.png"
+    },
+    {
+      "id": "drink-6",
+      "name": "Ginger Mango Revive",
+      "slug": "ginger-mango-revive",
+      "description": "Mangga tropis dengan jahe.",
+      "benefits": "Meningkatkan sirkulasi darah.",
+      "ingredients": [
+        "Fresh Mango",
+        "Ginger Extract",
+        "Turmeric Hint",
+        "Ice"
+      ],
+      "mood_category": "energy-boost",
+      "image_url": "/drinks/drink-06.png"
+    },
+    {
+      "id": "drink-7",
+      "name": "Minty Brain Brew",
+      "slug": "minty-brain-brew",
+      "description": "Minuman hijau dengan daun mint segar.",
+      "benefits": "Meningkatkan kewaspadaan mental.",
+      "ingredients": [
+        "Fresh Mint Leaves",
+        "Green Tea",
+        "Cucumber",
+        "Lime"
+      ],
+      "mood_category": "focus-mode",
+      "image_url": "/drinks/drink-07.png"
+    },
+    {
+      "id": "drink-8",
+      "name": "Dark Cocoa Clarity",
+      "slug": "dark-cocoa-clarity",
+      "description": "Raw cacao dengan almond milk.",
+      "benefits": "Meningkatkan aliran darah ke otak.",
+      "ingredients": [
+        "Raw Cacao Powder",
+        "Almond Milk",
+        "Maca Powder",
+        "Sea Salt"
+      ],
+      "mood_category": "focus-mode",
+      "image_url": "/drinks/drink-08.png"
+    },
+    {
+      "id": "drink-9",
+      "name": "Ginkgo Green Focus",
+      "slug": "ginkgo-green-focus",
+      "description": "Ekstrak ginkgo biloba dengan apel hijau.",
+      "benefits": "Mendukung memori jangka pendek.",
+      "ingredients": [
+        "Green Apple",
+        "Ginkgo Biloba Extract",
+        "Celery",
+        "Lemon"
+      ],
+      "mood_category": "focus-mode",
+      "image_url": "/drinks/drink-09.png"
+    },
+    {
+      "id": "drink-10",
+      "name": "Sunny Orange Splash",
+      "slug": "sunny-orange-splash",
+      "description": "Jeruk, markisa, dan air kelapa muda.",
+      "benefits": "Merangsang hormon bahagia.",
+      "ingredients": [
+        "Orange Juice",
+        "Passion Fruit",
+        "Young Coconut Water"
+      ],
+      "mood_category": "mood-booster",
+      "image_url": "/drinks/drink-10.png"
+    },
+    {
+      "id": "drink-11",
+      "name": "Tropical Joy Potion",
+      "slug": "tropical-joy-potion",
+      "description": "Nanas dan kelapa bercampur.",
+      "benefits": "Memberikan rasa ceria.",
+      "ingredients": [
+        "Pineapple Chunk",
+        "Coconut Cream",
+        "Vanilla Extract"
+      ],
+      "mood_category": "mood-booster",
+      "image_url": "/drinks/drink-11.png"
+    },
+    {
+      "id": "drink-12",
+      "name": "Monsella",
+      "slug": "monsella",
+      "description": "Membantu meningkatkan energi dan suasana hati secara alami dengan perpaduan buah tropis dan herbal adaptogenik.",
+      "benefits": "Meningkatkan energi dan suasana hati secara alami.",
+      "ingredients": [
+        "Buah Naga",
+        "Lemon Segar",
+        "Madu Hutan",
+        "Jahe",
+        "Mint"
+      ],
+      "mood_category": "mood-booster",
+      "image_url": "/drinks/drink-12.png"
+    },
+    {
+      "id": "drink-13",
+      "name": "Cinnamon Spice Calm",
+      "slug": "cinnamon-spice-calm",
+      "description": "Minuman hangat dengan kayu manis dan susu oat, menenangkan pikiran.",
+      "benefits": "Membantu relaksasi dan mengurangi stres.",
+      "ingredients": [
+        "Oat Milk",
+        "Cinnamon",
+        "Honey",
+        "Nutmeg"
+      ],
+      "mood_category": "relaxation",
+      "image_url": "/drinks/drink-13.png"
+    },
+    {
+      "id": "drink-14",
+      "name": "Vanilla Oat Dream",
+      "slug": "vanilla-oat-dream",
+      "description": "Susu oat dengan ekstrak vanilla.",
+      "benefits": "Menenangkan, menurunkan tekanan darah.",
+      "ingredients": [
+        "Madagascar Vanilla",
+        "Oat Milk",
+        "Nutmeg Sprinkle"
+      ],
+      "mood_category": "relaxation",
+      "image_url": "/drinks/drink-14.png"
+    },
+    {
+      "id": "drink-15",
+      "name": "Peppermint Chill Infusion",
+      "slug": "peppermint-chill-infusion",
+      "description": "Teh peppermint dingin.",
+      "benefits": "Meredakan ketegangan otot pencernaan.",
+      "ingredients": [
+        "Peppermint Leaves",
+        "Cold Filtered Water",
+        "Cucumber Slice"
+      ],
+      "mood_category": "relaxation",
+      "image_url": "/drinks/drink-15.png"
+    }
+  ]
+}
